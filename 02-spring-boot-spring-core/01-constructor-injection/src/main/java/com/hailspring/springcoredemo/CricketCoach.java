@@ -1,0 +1,13 @@
+package com.hailspring.springcoredemo;
+
+import org.springframework.stereotype.Component;
+
+//this marks the class as spring bean and makes it available for the Dependency Injection
+@Component
+public class CricketCoach implements Coach{
+
+    @Override
+    public String getDailyWorkout() {
+        return "Practise fast bowling for 15 mins.";
+    }
+}
