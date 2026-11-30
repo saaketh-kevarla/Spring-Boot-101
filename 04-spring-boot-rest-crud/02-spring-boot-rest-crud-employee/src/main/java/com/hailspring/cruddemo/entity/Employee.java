@@ -7,7 +7,7 @@ import jakarta.persistence.*;
 public class Employee {
     // define fields
     @Id
-    @GeneratedValue(strategy = GenerationType.AUTO)
+    @GeneratedValue(strategy = GenerationType.IDENTITY)
     @Column(name="id")
     private int id;
 
@@ -23,10 +23,12 @@ public class Employee {
     //define constructors
 
     //No-arg constructor is required by JPA Hibernate
-    
 
-    public Employee(int id, String firstName, String lastName, String email) {
-        this.id = id;
+
+    public Employee() {
+    }
+
+    public Employee(String firstName, String lastName, String email) {
         this.firstName = firstName;
         this.lastName = lastName;
         this.email = email;

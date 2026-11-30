@@ -7,10 +7,10 @@
         <sourceTestOutputDir name="target/generated-test-sources/test-annotations" />
         <outputRelativeToContentRoot value="true" />
         <module name="springcoredemo" />
-        <module name="springcoredemo (1)" />
       </profile>
     </annotationProcessing>
     <bytecodeTargetLevel>
+      <module name="springcoredemo (1)" target="22" />
       <module name="springcoredemo (2)" target="22" />
       <module name="springcoredemo (3)" target="22" />
     </bytecodeTargetLevel>

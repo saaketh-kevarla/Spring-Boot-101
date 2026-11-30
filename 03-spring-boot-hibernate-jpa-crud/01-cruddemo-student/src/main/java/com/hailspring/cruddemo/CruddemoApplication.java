@@ -74,7 +74,7 @@ public class CruddemoApplication {
 
 		// display the list of students
 		for(Student s: mystudents){
-			System.out.println(s);
+			System.out.println(s);a
 		}
 	}
 

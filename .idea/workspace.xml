@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ChangeListManager">
+    <list default="true" id="7ba7d66a-5c9d-4cf0-b956-6453b8d3f859" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/01-spring-boot-overview/.idea/compiler.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/01-spring-boot-overview/.idea/encodings.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/01-spring-boot-overview/.idea/jarRepositories.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Practice/.idea/Practice.iml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/01-spring-boot-overview/.idea/misc.xml" beforeDir="false" afterPath="$PROJECT_DIR$/01-spring-boot-overview/.idea/misc.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/01-spring-boot-overview/01-spring-boot-demo/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/01-spring-boot-overview/01-spring-boot-demo/pom.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/02-spring-boot-spring-core/.idea/compiler.xml" beforeDir="false" afterPath="$PROJECT_DIR$/02-spring-boot-spring-core/.idea/compiler.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/02-spring-boot-spring-core/.idea/misc.xml" beforeDir="false" afterPath="$PROJECT_DIR$/02-spring-boot-spring-core/.idea/misc.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/03-spring-boot-hibernate-jpa-crud/01-cruddemo-student/src/main/java/com/hailspring/cruddemo/CruddemoApplication.java" beforeDir="false" afterPath="$PROJECT_DIR$/03-spring-boot-hibernate-jpa-crud/01-cruddemo-student/src/main/java/com/hailspring/cruddemo/CruddemoApplication.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/04-spring-boot-rest-crud/02-spring-boot-rest-crud-employee/src/main/java/com/hailspring/cruddemo/dao/EmployeeDAO.java" beforeDir="false" afterPath="$PROJECT_DIR$/04-spring-boot-rest-crud/02-spring-boot-rest-crud-employee/src/main/java/com/hailspring/cruddemo/dao/EmployeeDAO.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/04-spring-boot-rest-crud/02-spring-boot-rest-crud-employee/src/main/java/com/hailspring/cruddemo/dao/EmployeeDAOJpaImpl.java" beforeDir="false" afterPath="$PROJECT_DIR$/04-spring-boot-rest-crud/02-spring-boot-rest-crud-employee/src/main/java/com/hailspring/cruddemo/dao/EmployeeDAOJpaImpl.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/04-spring-boot-rest-crud/02-spring-boot-rest-crud-employee/src/main/java/com/hailspring/cruddemo/entity/Employee.java" beforeDir="false" afterPath="$PROJECT_DIR$/04-spring-boot-rest-crud/02-spring-boot-rest-crud-employee/src/main/java/com/hailspring/cruddemo/entity/Employee.java" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="ProjectColorInfo"><![CDATA[{
+  "associatedIndex": 7
+}]]></component>
+  <component name="ProjectId" id="3MjTA3lqC5zf5ZKeBdfbJh5DPXb" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "git-widget-placeholder": "main",
+    "kotlin-language-version-configured": "true",
+    "last_opened_file_path": "/Users/saaketh/Desktop/Hail_Spring/Spring-Boot-101"
+  }
+}]]></component>
+  <component name="SpellCheckerSettings" RuntimeDictionaries="0" Folders="0" CustomDictionaries="0" DefaultDictionary="application-level" UseSingleDictionary="true" transferred="true" />
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="7ba7d66a-5c9d-4cf0-b956-6453b8d3f859" name="Changes" comment="" />
+      <created>1795862829763</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1795862829763</updated>
+    </task>
+    <servers />
+  </component>
+</project>
