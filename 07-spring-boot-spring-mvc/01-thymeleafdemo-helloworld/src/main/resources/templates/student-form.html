@@ -1,0 +1,33 @@
+<!DOCTYPE HTML>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title>Student Registration Form</title>
+</head>
+<h3>Student Registration Form</h3>
+<body>
+<form th:action="@{/ProcessStudentForm}" th:object="${student}"   method = "POST">
+    FirstName: <input type="text" th:field = "*{firstName}">
+    <br><br>
+    LastName: <input type ="text" th:field = "*{lastName}">
+    <br><br>
+
+    <select th:field ="*{country}">
+       <option th:each="tempCountry : ${countries}"  th:value="${tempCountry}"  th:text="${tempCountry}" ></option>
+
+    </select>
+
+    <br><br>
+
+    Favorite Programming Language:
+    <input type="radio" th:field="*{favoriteLanguage}" th:value="'Go'">Go
+    <input type= "radio" th:field="*{favoriteLanguage}" th:value="'Java'">Java
+    <input type= "radio" th:field="*{favoriteLanguage}" th:value="'C#'">C#
+
+    <br><br>
+
+
+    <input type="submit" value="submit">
+</form>
+
+</body>
+</html>
