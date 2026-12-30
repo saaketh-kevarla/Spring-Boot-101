@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8" >
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-Zenh87qX5JnK2Jl0vWa8Ck2rdkQ2Bzep5IDxbcnCeuOxjzrPF/et3URy9Bv1WTRi" crossorigin="anonymous">
+    <title>Employee Form</title>
+
+</head>
+<body>
+    <p>;)</p>
+    <form th:action="@{/employees/save}"  method="POST" th:object="${employee}">
+
+        <input type="hidden" th:field="*{id}">
+        Enter FirstName: <input th:field="*{firstName}" placeholder="firstName" class="form-control mb-4 w-25" >
+
+        <br><br>
+
+        Enter LastName: <input th:field = "*{lastName}" placeholder="lastName" class="form-control mb-4 w-25" >
+
+        <br><br>
+
+        Enter Email : <input th:field="*{email}" placeholder="Email" class="form-control mb-4 w-25" >
+
+        <br><br>
+
+        <button type="submit" class="btn btn-info col-2">Submit</button>
+
+    </form>
+
+    <br><br>
+    <a th:href="@{/employees/list}" class="btn btn-primary btn-sm mb-3">Return to List</a>
+</body>
+</html>

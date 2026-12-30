@@ -1,0 +1,163 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="034fd072-711a-4be3-9949-382455048dcb" name="Changes" comment="">
+      <change beforePath="$PROJECT_DIR$/../04-spring-boot-rest-crud/04-spring-boot-rest-crud-employee-with-spring-data-rest/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/../04-spring-boot-rest-crud/04-spring-boot-rest-crud-employee-with-spring-data-rest/pom.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../04-spring-boot-rest-crud/04-spring-boot-rest-crud-employee-with-spring-data-rest/src/main/resources/application.properties" beforeDir="false" afterPath="$PROJECT_DIR$/../04-spring-boot-rest-crud/04-spring-boot-rest-crud-employee-with-spring-data-rest/src/main/resources/application.properties" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/.gitignore" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/07-spring-boot-spring-mvc.iml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/compiler.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/encodings.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/jarRepositories.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/misc.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/modules.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/vcs.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/01-thymeleafdemo-helloworld/.gitattributes" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/01-thymeleafdemo-helloworld/.gitignore" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/01-thymeleafdemo-helloworld/.mvn/wrapper/maven-wrapper.properties" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/01-thymeleafdemo-helloworld/mvnw" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/01-thymeleafdemo-helloworld/mvnw.cmd" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/01-thymeleafdemo-helloworld/pom.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/01-thymeleafdemo-helloworld/src/main/java/com/hailspring/springboot/thymeleafdemo/ThymeleafdemoApplication.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/01-thymeleafdemo-helloworld/src/main/java/com/hailspring/springboot/thymeleafdemo/controllers/DemoController.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/01-thymeleafdemo-helloworld/src/main/java/com/hailspring/springboot/thymeleafdemo/controllers/HelloWorldController.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/01-thymeleafdemo-helloworld/src/main/java/com/hailspring/springboot/thymeleafdemo/controllers/StudentController.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/01-thymeleafdemo-helloworld/src/main/java/com/hailspring/springboot/thymeleafdemo/model/Student.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/01-thymeleafdemo-helloworld/src/main/resources/application.properties" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/01-thymeleafdemo-helloworld/src/main/resources/static/css/demo.css" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/01-thymeleafdemo-helloworld/src/main/resources/templates/helloworld" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/01-thymeleafdemo-helloworld/src/main/resources/templates/helloworld-form.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/01-thymeleafdemo-helloworld/src/main/resources/templates/helloworld.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/01-thymeleafdemo-helloworld/src/main/resources/templates/student-confirmation.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/01-thymeleafdemo-helloworld/src/main/resources/templates/student-form.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/01-thymeleafdemo-helloworld/src/test/java/com/hailspring/springboot/thymeleafdemo/ThymeleafdemoApplicationTests.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/validatationdemo/.gitattributes" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/validatationdemo/.gitignore" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/validatationdemo/.mvn/wrapper/maven-wrapper.properties" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/validatationdemo/mvnw" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/validatationdemo/mvnw.cmd" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/validatationdemo/pom.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/validatationdemo/src/main/java/com/hailspring/springmvc/Customer.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/validatationdemo/src/main/java/com/hailspring/springmvc/CustomerController.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/validatationdemo/src/main/java/com/hailspring/springmvc/ValidatationdemoApplication.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/validatationdemo/src/main/java/com/hailspring/springmvc/validation/CourseCode.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/validatationdemo/src/main/java/com/hailspring/springmvc/validation/CourseCodeConstraintValidator.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/validatationdemo/src/main/resources/application.properties" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/validatationdemo/src/main/resources/messages.properties" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/validatationdemo/src/main/resources/templates/customer-confirmation.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/validatationdemo/src/main/resources/templates/customer-form.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/validatationdemo/src/test/java/com/hailspring/springmvc/ValidatationdemoApplicationTests.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Practice/.idea/compiler.xml" beforeDir="false" afterPath="$PROJECT_DIR$/../Practice/.idea/compiler.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Practice/.idea/encodings.xml" beforeDir="false" afterPath="$PROJECT_DIR$/../Practice/.idea/encodings.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Practice/.idea/misc.xml" beforeDir="false" afterPath="$PROJECT_DIR$/../Practice/.idea/misc.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Practice/SpringRestApp 5 SpringData JPA/.gitattributes" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Practice/SpringRestApp 5 SpringData JPA/.gitignore" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Practice/SpringRestApp 5 SpringData JPA/.mvn/wrapper/maven-wrapper.properties" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Practice/SpringRestApp 5 SpringData JPA/mvnw" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Practice/SpringRestApp 5 SpringData JPA/mvnw.cmd" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Practice/SpringRestApp 5 SpringData JPA/pom.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Practice/SpringRestApp 5 SpringData JPA/src/main/java/com/springrestapp/demo/DAO/EmployeeRepository.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Practice/SpringRestApp 5 SpringData JPA/src/main/java/com/springrestapp/demo/DemoApplication.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Practice/SpringRestApp 5 SpringData JPA/src/main/java/com/springrestapp/demo/Entity/Employee.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Practice/SpringRestApp 5 SpringData JPA/src/main/resources/application.properties" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Practice/SpringRestApp 5 SpringData JPA/src/test/java/com/springrestapp/demo/DemoApplicationTests.java" beforeDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="CompilerWorkspaceConfiguration">
+    <option name="MAKE_PROJECT_ON_SAVE" value="true" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="HTML File" />
+        <option value="Class" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$/.." />
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 0
+}</component>
+  <component name="ProjectId" id="3NGsR8tItlPueYSiEkTaSrTGtya" />
+  <component name="ProjectLevelVcsManager">
+    <ConfirmationsSetting value="1" id="Add" />
+  </component>
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;Application.ThymeleafdemoApplication.executor&quot;: &quot;Run&quot;,
+    &quot;Application.ValidatationdemoApplication.executor&quot;: &quot;Run&quot;,
+    &quot;DefaultHtmlFileTemplate&quot;: &quot;HTML File&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;main&quot;,
+    &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
+    &quot;last_opened_file_path&quot;: &quot;/Users/saaketh/Desktop/Hail_Spring/Spring-Boot-101/07-spring-boot-spring-mvc&quot;,
+    &quot;project.structure.last.edited&quot;: &quot;Project&quot;,
+    &quot;project.structure.proportion&quot;: &quot;0.0&quot;,
+    &quot;project.structure.side.proportion&quot;: &quot;0.0&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;project.propCompiler&quot;
+  }
+}</component>
+  <component name="RecentsManager">
+    <key name="CopyFile.RECENT_KEYS">
+      <recent name="$PROJECT_DIR$/01-thymeleafdemo-helloworld/src/main/resources/templates" />
+    </key>
+  </component>
+  <component name="RunManager" selected="Application.ValidatationdemoApplication">
+    <configuration name="ThymeleafdemoApplication" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="com.hailspring.springboot.thymeleafdemo.ThymeleafdemoApplication" />
+      <module name="thymeleafdemo" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="com.hailspring.springboot.thymeleafdemo.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="ValidatationdemoApplication" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="com.hailspring.springmvc.ValidatationdemoApplication" />
+      <module name="validatationdemo" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="com.hailspring.springmvc.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <recent_temporary>
+      <list>
+        <item itemvalue="Application.ValidatationdemoApplication" />
+        <item itemvalue="Application.ThymeleafdemoApplication" />
+      </list>
+    </recent_temporary>
+  </component>
+  <component name="SpellCheckerSettings" RuntimeDictionaries="0" Folders="0" CustomDictionaries="0" DefaultDictionary="application-level" UseSingleDictionary="true" transferred="true" />
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="034fd072-711a-4be3-9949-382455048dcb" name="Changes" comment="" />
+      <created>1796884727852</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1796884727852</updated>
+    </task>
+    <servers />
+  </component>
+</project>

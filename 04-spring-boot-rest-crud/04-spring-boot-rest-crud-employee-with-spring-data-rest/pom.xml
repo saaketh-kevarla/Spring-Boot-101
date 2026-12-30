@@ -31,11 +31,6 @@
 	</properties>
 	<dependencies>
 		<!-- Adding dependency for Spring Doc -->
-		<dependency>
-			<groupId>org.springdoc</groupId>
-			<artifactId>springdoc-openapi-starter-webmvc-ui</artifactId>
-			<version>3.0.1</version>
-		</dependency>
 
 		<!-- Add dependency for Spring Data REST -->
 		<dependency>
